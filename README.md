@@ -1,6 +1,14 @@
 # moi-swatches
 
-Build a color picker with keyboard focus, hex accessibility labels and custom painting. Supports Windows x64 and Android arm64-v8a and x86_64.
+Build a color picker with keyboard focus, hex accessibility labels and custom painting.
+
+**[3.0.0](https://github.com/moi-meta/moi-swatches/releases/tag/v3.0.0)** · [moi SDK](https://github.com/moi-meta/moi#installation) 0.35.0 or later in the 0.x series
+
+**Targets** Windows x64, Android ARM64 and Android x86-64
+
+## Use in a project
+
+Run from the directory containing `moi.json`.
 
 ```sh
 moi add moi-swatches@3.0.0
@@ -14,7 +22,7 @@ moi add moi-swatches@3.0.0
 (swatches/swatch-button 'mint (car shades) #t '(pick 0))
 ```
 
-`ramp` returns five packed RGB colors. Each button measures 48 by 64 logical units. Use a unique key and supply the event for your reducer. See [Palette](https://github.com/moi-meta/moi/tree/main/examples/palette) for a complete application.
+`swatches/ramp` returns five packed RGB colors. Keep the chosen index in your model and pass a true selected flag only for the current shade. Each button measures 48 by 64 logical units. Use a unique key and supply the event for your reducer. See [Palette](https://github.com/moi-meta/moi/tree/main/examples/palette) for a complete application.
 
 ## Upgrading
 
