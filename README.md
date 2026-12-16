@@ -2,16 +2,16 @@
 
 Build a color picker with keyboard focus, hex accessibility labels and custom painting.
 
-**[3.0.0](https://github.com/moi-meta/moi-swatches/releases/tag/v3.0.0)** · [moi SDK](https://github.com/moi-meta/moi#installation) 0.35.0 or later in the 0.x series
+**[3.1.0](https://github.com/moi-meta/moi-swatches/releases/tag/v3.1.0)** · [moi SDK](https://github.com/moi-meta/moi#installation) 0.35.0 or later in the 0.x series
 
-**Targets** Windows x64, Android ARM64 and Android x86-64
+**Targets** Windows x64, Linux x64, macOS ARM64 and x64, Android ARM64 and x86-64
 
 ## Use in a project
 
 Run from the directory containing `moi.json`.
 
 ```sh
-moi add moi-swatches@3.0.0
+moi add moi-swatches@3.1.0
 ```
 
 ```scheme
@@ -26,6 +26,6 @@ moi add moi-swatches@3.0.0
 
 ## Upgrading
 
-Version 3 renames the package and library from `swatches` to `moi-swatches`. All three functions keep their signatures. The registry installs [moi-spectrum 2.0.0](https://github.com/moi-meta/moi-spectrum) automatically. Remove the old package with `moi remove swatches`, update your import and add the new package. Version 3 supports moi 0.35.0 through 0.x.
+Version 3 renames the package and library from `swatches` to `moi-swatches`. All three functions keep their signatures. The registry installs [moi-spectrum 2.1.0](https://github.com/moi-meta/moi-spectrum) automatically. Remove the old package with `moi remove swatches`, update your import and add the new package. Version 3 supports moi 0.35.0 through 0.x.
 
 Run `moi publish . --output out` to validate and package the source locally. See [LICENSE](LICENSE) for terms.
