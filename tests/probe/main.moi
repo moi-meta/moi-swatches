@@ -1,11 +1,16 @@
 (import
   (open moi/test)
   moi
+  moi/test/screen
   moi-swatches:swatches)
 
 (test "moi-swatches release probe"
   (expect (= 5 (length (swatches/ramp 165))))
-  (expect (swatches/hex-color #x11ff88) => "#11FF88"))
+  (expect (swatches/hex-color #x11ff88) => "#11FF88")
+  (def page (screen/mount (swatches/swatch-button :mint #x11ff88 #t '(pick 0)) 48 64))
+  (expect (screen/accessible-name page :mint) => "#11FF88")
+  (expect (screen/role page :mint) => :button)
+  (expect (screen/tap! page :mint) => '(pick 0)))
 
 (moi/log-line "PASS package probe")
 

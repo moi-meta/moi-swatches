@@ -2,7 +2,7 @@
 
 Build a color picker with keyboard focus, hex accessibility labels and custom painting.
 
-**[3.1.0](https://github.com/moi-meta/moi-swatches/releases/tag/v3.1.0)** · [moi SDK](https://github.com/moi-meta/moi#installation) 0.35.0 or later in the 0.x series
+**[4.0.0](https://github.com/moi-meta/moi-swatches/releases/tag/v4.0.0)** · [moi SDK](https://github.com/moi-meta/moi#installation) 0.38.0 or later in the 0.x series
 
 **Targets** Windows x64, Linux x64, macOS ARM64 and x64, Android ARM64 and x86-64
 
@@ -11,7 +11,7 @@ Build a color picker with keyboard focus, hex accessibility labels and custom pa
 Run from the directory containing `moi.json`.
 
 ```sh
-moi add moi-swatches@3.1.0
+moi add moi-swatches@4.0.0
 ```
 
 ```scheme
@@ -26,10 +26,10 @@ moi add moi-swatches@3.1.0
 
 ## Upgrading
 
-Version 3 renames the package and library from `swatches` to `moi-swatches`. All three functions keep their signatures. The registry installs [moi-spectrum 2.1.0](https://github.com/moi-meta/moi-spectrum) automatically. Use your earlier SDK to remove the old package with `moi remove swatches`, update your import and add the new package. Version 3 supports moi 0.35.0 through 0.x.
+Version 3 renames the package and library from `swatches` to `moi-swatches`. All three functions keep their signatures. The registry installs [moi-spectrum 2.1.0](https://github.com/moi-meta/moi-spectrum) automatically. Use your earlier SDK to remove the old package with `moi remove swatches`, update your import and add the new package. Version 4 uses the current `moi/view` library and raises the SDK minimum to 0.38.0. The button and color APIs are unchanged.
 
 Run `moi publish . --output out` to validate and package the source locally. See [LICENSE](LICENSE) for terms.
 
 ## Release probe
 
-From a [moi 0.61.0 or later](https://github.com/moi-meta/moi/blob/main/docs/testing.md#testing-an-app) checkout, run `moi test --suite package-probe --source ../moi-swatches`. This builds a temporary release from the local package and runs [the probe](tests/probe/main.moi) with the SDK’s expectations.
+From a [moi 0.62.0 or later](https://github.com/moi-meta/moi/blob/main/docs/testing.md#testing-an-app) checkout, run `moi test --suite package-probe --source ../moi-swatches`. This builds a temporary release from the local package and runs [the probe](tests/probe/main.moi) with the SDK’s expectations.

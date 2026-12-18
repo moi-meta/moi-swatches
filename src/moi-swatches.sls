@@ -2,7 +2,7 @@
   (export ramp hex-color swatch-button)
   (import (chezscheme)
           (moi-spectrum)
-          (prefix (moi container) container/)
+          (prefix (moi view) view/)
           (prefix (moi canvas) canvas/)
           (prefix (moi layout) layout/))
   (define (ramp hue)
@@ -13,12 +13,12 @@
       (error 'hex-color "expected packed RGB" rgb))
     (string-upcase (format "#~6,'0x" rgb)))
   (define (swatch-button key rgb selected? event)
-    (container/size 48 64
-      (container/selected selected?
-        (container/paint-local [tree node width height]
-            (container/button key (hex-color rgb) event)
+    (view/size 48 64
+      (view/selected selected?
+        (view/paint-local [tree node width height]
+            (view/button key (hex-color rgb) event)
           (let* ([box (layout/bounds 0 0 width height)]
-                 [state (container/interaction tree node)]
+                 [state (view/interaction tree node)]
                  [edge (cond [(eq? state 'pressed) 6]
                              [(eq? state 'focus) 5]
                              [selected? 4]
