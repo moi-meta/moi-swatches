@@ -1,9 +1,12 @@
 (import
+  (open moi/test)
   moi
   moi-swatches:swatches)
 
-(assert (= 5 (length (swatches/ramp 165))))
-(assert (equal? "#11FF88" (swatches/hex-color #x11ff88)))
+(test "moi-swatches release probe"
+  (expect (= 5 (length (swatches/ramp 165))))
+  (expect (swatches/hex-color #x11ff88) => "#11FF88"))
+
 (moi/log-line "PASS package probe")
 
 (defevent update [model event]

@@ -26,6 +26,10 @@ moi add moi-swatches@3.1.0
 
 ## Upgrading
 
-Version 3 renames the package and library from `swatches` to `moi-swatches`. All three functions keep their signatures. The registry installs [moi-spectrum 2.1.0](https://github.com/moi-meta/moi-spectrum) automatically. Remove the old package with `moi remove swatches`, update your import and add the new package. Version 3 supports moi 0.35.0 through 0.x.
+Version 3 renames the package and library from `swatches` to `moi-swatches`. All three functions keep their signatures. The registry installs [moi-spectrum 2.1.0](https://github.com/moi-meta/moi-spectrum) automatically. Use your earlier SDK to remove the old package with `moi remove swatches`, update your import and add the new package. Version 3 supports moi 0.35.0 through 0.x.
 
 Run `moi publish . --output out` to validate and package the source locally. See [LICENSE](LICENSE) for terms.
+
+## Release probe
+
+From a [moi 0.61.0 or later](https://github.com/moi-meta/moi/blob/main/docs/testing.md#testing-an-app) checkout, run `moi test --suite package-probe --source ../moi-swatches`. This builds a temporary release from the local package and runs [the probe](tests/probe/main.moi) with the SDK’s expectations.
