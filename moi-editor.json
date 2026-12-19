@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "libraries": {
+    "moi-swatches": {
+      "ramp": {
+        "summary": "Build five swatches from a hue in degrees.",
+        "returns": "A list of RGB integers, light to dark.",
+        "example": "(@ 165)"
+      },
+      "hex-color": {
+        "summary": "Format a packed RGB color using six uppercase hexadecimal digits.",
+        "returns": "A string beginning with #.",
+        "example": "(@ #x00ffaa)"
+      },
+      "swatch-button": {
+        "summary": "Make a selectable color sample with a stable key, RGB value, selection flag and event.",
+        "returns": "A button element.",
+        "example": "(@ :mint #x33cc99 #f '(pick mint))"
+      }
+    }
+  }
+}
