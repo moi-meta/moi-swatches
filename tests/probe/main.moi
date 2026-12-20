@@ -5,6 +5,7 @@
   moi-swatches:swatches)
 
 (test "moi-swatches release probe"
+  (expect (swatches/hex-color (list-ref (swatches/ramp 165) 2)) => "#58E8C4")
   (expect (= 5 (length (swatches/ramp 165))))
   (expect (swatches/hex-color #x11ff88) => "#11FF88")
   (def page (screen/mount (swatches/swatch-button :mint #x11ff88 #t '(pick 0)) 48 64))

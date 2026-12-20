@@ -1,7 +1,7 @@
 {
   "name": "moi-swatches",
-  "version": "4.0.1",
+  "version": "4.1.0",
   "requires": {
-    "moi-spectrum": "2.1.1"
+    "moi-spectrum": "2.2.0"
   }
 }
