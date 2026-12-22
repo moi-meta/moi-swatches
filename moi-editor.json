@@ -1,21 +1,51 @@
 {
-  "schema": 1,
+  "schema": 2,
   "libraries": {
     "moi-swatches": {
       "ramp": {
         "summary": "Build five swatches from a hue in degrees.",
         "returns": "A list of RGB integers, light to dark.",
-        "example": "(@ 165)"
+        "example": "(@ 165)",
+        "parameters": {
+          "hue": {
+            "type": "integer",
+            "description": "Hue angle in degrees."
+          }
+        }
       },
       "hex-color": {
         "summary": "Format a packed RGB color using six uppercase hexadecimal digits.",
         "returns": "A string beginning with #.",
-        "example": "(@ #x00ffaa)"
+        "example": "(@ #x00ffaa)",
+        "parameters": {
+          "rgb": {
+            "type": "integer",
+            "description": "Packed RGB, 0 through #xffffff."
+          }
+        }
       },
       "swatch-button": {
         "summary": "Make a selectable color sample with a stable key, RGB value, selection flag and event.",
         "returns": "A button element.",
-        "example": "(@ :mint #x33cc99 #f '(pick mint))"
+        "example": "(@ :mint #x33cc99 #f '(pick mint))",
+        "parameters": {
+          "key": {
+            "type": "key",
+            "description": "Stable identity across renders."
+          },
+          "rgb": {
+            "type": "integer",
+            "description": "Packed RGB, 0 through #xffffff."
+          },
+          "selected?": {
+            "type": "boolean",
+            "description": "True highlights this swatch."
+          },
+          "event": {
+            "type": "message",
+            "description": "Event sent when the user activates the swatch."
+          }
+        }
       }
     }
   }
