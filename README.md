@@ -2,7 +2,7 @@
 
 Accessible color buttons and five-shade ramps for moi UI.
 
-**6.0.0** for moi 1.1 · [API reference](https://moi-meta.github.io/moi/v1.1.0/#moi-swatches@6.0.0) · [Registry](https://moi-meta.github.io/moi-registry/?package=moi-swatches@6.0.0) · [For moi 1.0.x](https://github.com/moi-meta/moi-swatches/tree/v5.0.0)
+**7.0.0** for moi 2.0.0-beta.1 · [API reference](https://moi-meta.github.io/moi/v2.0.0-beta.1/#moi-swatches@7.0.0) · [Registry](https://moi-meta.github.io/moi-registry/?package=moi-swatches@7.0.0) · [For moi 1.1](https://github.com/moi-meta/moi-swatches/tree/v6.0.0)
 
 Build a color picker with keyboard focus, hex accessibility labels and custom painting.
 
@@ -15,7 +15,7 @@ The [editor metadata](moi-editor.json) ships with this version. Run `moi deps .`
 Run from the directory containing `moi.json`.
 
 ```sh
-moi add moi-swatches@6.0.0
+moi add moi-swatches@7.0.0
 ```
 
 ```scheme
@@ -30,13 +30,13 @@ moi add moi-swatches@6.0.0
 
 ## Upgrading
 
-Run `moi update moi-swatches` to install [moi-spectrum 4.0.0](https://github.com/moi-meta/moi-spectrum/releases/tag/v4.0.0) with native ABI 2. The button and color APIs are unchanged.
+Run `moi update moi-swatches` to install [moi-spectrum 5.0.0](https://github.com/moi-meta/moi-spectrum/releases/tag/v5.0.0) with native ABI 2. The button and color APIs are unchanged.
 
 Run `moi publish . --output out` to validate and package the source locally. See [LICENSE](LICENSE) for terms.
 
 ## Release probe
 
-From a [moi 1.1.0 or later](https://github.com/moi-meta/moi/blob/main/docs/testing.md#testing-an-app) checkout, run `moi test --suite package-probe --source ../moi-swatches`. This builds a temporary release from the local package and runs [the probe](tests/probe/main.moi) with the SDK’s expectations.
+From a [moi 2.0.0-beta.1](https://github.com/moi-meta/moi/blob/v2.0.0-beta.1/docs/testing.md#testing-an-app) checkout, run `moi test --suite package-probe --source ../moi-swatches`. This builds a temporary release from the local package and runs [the probe](tests/probe/main.moi) with the SDK’s expectations.
 
 ## Public API
 
@@ -48,6 +48,6 @@ Select a call for its parameters, return value, examples and source. For local h
 
 | Call | Purpose |
 | --- | --- |
-| [`(swatches/hex-color rgb)`](https://moi-meta.github.io/moi/v1.1.0/#moi-swatches@6.0.0/hex-color) | Format a packed RGB color using six uppercase hexadecimal digits. |
-| [`(swatches/ramp hue)`](https://moi-meta.github.io/moi/v1.1.0/#moi-swatches@6.0.0/ramp) | Build five swatches from a hue in degrees. |
-| [`(swatches/swatch-button key rgb selected? event)`](https://moi-meta.github.io/moi/v1.1.0/#moi-swatches@6.0.0/swatch-button) | Make a selectable color sample with a stable key, RGB value, selection flag and event. |
+| [`(swatches/hex-color rgb)`](https://moi-meta.github.io/moi/v2.0.0-beta.1/#moi-swatches@7.0.0/hex-color) | Format a packed RGB color using six uppercase hexadecimal digits. |
+| [`(swatches/ramp hue)`](https://moi-meta.github.io/moi/v2.0.0-beta.1/#moi-swatches@7.0.0/ramp) | Build five swatches from a hue in degrees. |
+| [`(swatches/swatch-button key rgb selected? event)`](https://moi-meta.github.io/moi/v2.0.0-beta.1/#moi-swatches@7.0.0/swatch-button) | Make a selectable color sample with a stable key, RGB value, selection flag and event. |
